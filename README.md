@@ -1,6 +1,6 @@
 # GitHub Pages — Vibe Coding 2026-1
 
-Berikut adalah tautan GitHub Pages untuk repository `its-tmd-20261-vibe-coding` yang tercantum:
+Setiap prototipe di bawah ini adalah hasil eksplorasi dan ide para mahasiswa. **Pilih tautan, jelajahi karya mereka, dan lihat bagaimana gagasan riset diwujudkan menjadi prototipe interaktif!**
 
 | Repository | GitHub Pages |
 | --- | --- |
